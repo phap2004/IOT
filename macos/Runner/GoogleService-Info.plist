@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>428238065252-kemvg9pin7vc1eh5te5ahcrvg738bdnb.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.428238065252-kemvg9pin7vc1eh5te5ahcrvg738bdnb</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDSmZT6VIvZ0FcfjvjhA8Zl5AkA20XJ03c</string>
+	<key>GCM_SENDER_ID</key>
+	<string>428238065252</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.doaniot</string>
+	<key>PROJECT_ID</key>
+	<string>iotproject-8d8ec</string>
+	<key>STORAGE_BUCKET</key>
+	<string>iotproject-8d8ec.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:428238065252:ios:4e656353b83ceaaa9cd971</string>
+</dict>
+</plist>

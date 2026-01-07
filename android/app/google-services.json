@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "428238065252",
+    "project_id": "iotproject-8d8ec",
+    "storage_bucket": "iotproject-8d8ec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:428238065252:android:5a447c5ac7d8dd909cd971",
+        "android_client_info": {
+          "package_name": "com.example.doaniot"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "428238065252-15aurgfkobjt98kn6r7phbd0p3o33tpg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJYrGq5pYMR1HTJ8Za0z98u1s77BImUW4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "428238065252-15aurgfkobjt98kn6r7phbd0p3o33tpg.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "428238065252-mfeulkg3vhf1hfe428n689hm85e045l4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.vuquocphap.doaniot"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,25 @@
+Launching lib\main.dart on vivo 1915 in debug mode...
+Running Gradle task 'assembleDebug'...                          
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:checkDebugAarMetadata'.
+> Could not resolve all files for configuration ':app:debugRuntimeClasspath'.
+   > Could not find com.github.espressif:esp-idf-provisioning-android:lib-2.1.2.
+     Searched in the following locations:
+       - https://dl.google.com/dl/android/maven2/com/github/espressif/esp-idf-provisioning-android/lib-2.1.2/esp-idf-provisioning-android-lib-2.1.2.pom
+       - https://repo.maven.apache.org/maven2/com/github/espressif/esp-idf-provisioning-android/lib-2.1.2/esp-idf-provisioning-android-lib-2.1.2.pom
+       - https://storage.googleapis.com/download.flutter.io/com/github/espressif/esp-idf-provisioning-android/lib-2.1.2/esp-idf-provisioning-android-lib-2.1.2.pom
+     Required by:
+         project :app > project :flutter_esp_ble_prov
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 11s
+Running Gradle task 'assembleDebug'...                             11.7s
+Error: Gradle task assembleDebug failed with exit code 1
